@@ -78,9 +78,13 @@ Random Forest performed the best among the tested models.
 ## Project Structure
 
 blood-donation-prediction-ml
+
 │
+
 ├── BloodDonationPredictionMain.ipynb
+
 ├── transfusion.csv
+
 ├── README.md
 
 ---
